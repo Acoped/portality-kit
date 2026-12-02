@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "updated": "2026-12-02",
+  "studio": {
+    "name": "Portality",
+    "url": "https://portality.co"
+  },
+  "message": {
+    "en": {
+      "short": "More from Portality",
+      "headline": "Enjoying {game}?",
+      "body": "The best way to support our small indie studio is to check out our other games."
+    }
+  },
+  "games": [
+    {
+      "id": "crate_escape",
+      "steam_app_id": 5439380,
+      "state": "wishlist",
+      "names": {
+        "en": "Crate Escape: Program & Deliver"
+      },
+      "taglines": {
+        "en": "Program robots in secret; watch them all run."
+      },
+      "capsule": "img/5439380_460x215.jpg",
+      "capsule_sha256": "df5ed0d7be5f0efa00f021b3ccc2ab1f7ae11cda10e889e680e61c34f4178af7",
+      "header_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5439380/867c664f41951ed3c05b0adfeadd351ccfd783bd/header.jpg",
+      "store_url": "https://store.steampowered.com/app/5439380/",
+      "order": 10,
+      "show_from": "",
+      "show_until": "",
+      "hide_in": []
+    },
+    {
+      "id": "us_vs_them",
+      "steam_app_id": 5510140,
+      "state": "wishlist",
+      "names": {
+        "en": "Us Vs Them"
+      },
+      "taglines": {
+        "en": "Co-op: build by day, hold the walls by night."
+      },
+      "capsule": "",
+      "capsule_sha256": "",
+      "header_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5510140/d5f25fcf1dbc7e4648b46e73cc9278cd8aceeb96/header.jpg",
+      "store_url": "https://store.steampowered.com/app/5510140/",
+      "order": 15,
+      "show_from": "",
+      "show_until": "",
+      "hide_in": []
+    },
+    {
+      "id": "infinite_orienteering",
+      "steam_app_id": 4270500,
+      "state": "early_access",
+      "names": {
+        "en": "Infinite Orienteering: The Hiker's Path"
+      },
+      "taglines": {
+        "en": "Realistic orienteering: find the fastest route."
+      },
+      "capsule": "img/4270500_460x215.jpg",
+      "capsule_sha256": "7f4fa73bb7d4ccdb4b0511a2b1fde2b296634ed373a5d73c1fc807afeba06d06",
+      "header_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4270500/e1a826f9ddfe876685c961932ac81c1f3f61b13f/header.jpg",
+      "store_url": "https://store.steampowered.com/app/4270500/",
+      "order": 20,
+      "show_from": "",
+      "show_until": "",
+      "hide_in": []
+    },
+    {
+      "id": "voyager",
+      "steam_app_id": 1351180,
+      "state": "released",
+      "names": {
+        "en": "Voyager"
+      },
+      "taglines": {
+        "en": "Grab your backpack and travel the world."
+      },
+      "capsule": "",
+      "capsule_sha256": "",
+      "header_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1351180/header.jpg",
+      "store_url": "https://store.steampowered.com/app/1351180/",
+      "order": 30,
+      "show_from": "",
+      "show_until": "",
+      "hide_in": []
+    }
+  ]
+}
